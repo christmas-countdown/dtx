@@ -10,4 +10,6 @@ COPY src ./
 
 RUN bun install
 
+ENV BUN_FEATURE_FLAG_NO_ORPHANS=1 
+
 CMD ["bun", "."]
